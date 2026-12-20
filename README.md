@@ -4,6 +4,14 @@ Free PDF tools with **no upload, no limits, no sign-up, no watermark**.
 Everything runs in your browser — your files never leave your device.
 (Smallpdf / iLovePDF stop you after 2 files a day. This doesn't.)
 
+## ▶ Watch the tutorial
+
+
+
+https://github.com/user-attachments/assets/418c9976-bf83-4d4e-ba26-f817a1a8ff25
+
+
+
 ## Features
 
 - 🔗 **Merge PDFs** — join many PDFs into one, in your chosen order
